@@ -6,5 +6,5 @@
  - 或者也可以直接使用XUnity.AutoTranslator-ReiPatcher-x.x.x.zip
  - 也可以使用其他安装方式
 ## 安装XUnity.AutoTranslator
- - 如果你使用BepInEx，直接解压到游戏根目录即可完成安装
+ - 如果你使用BepInEx，先从https://github.com/BepInEx/BepInEx/releases下载BepInEx本体并解压到游戏根目录，再将autotranslator解压到游戏根目录即可完成安装
  - 如果你使用ReiPatcher，解压到游戏根目录后运行SetupReiPatcherAndAutoTranslator.exe，如果安装成功，应该会多出{游戏名}(Patch and Run)的快捷方式，运行即可
