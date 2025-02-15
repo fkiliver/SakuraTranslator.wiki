@@ -6,4 +6,11 @@
 请参考[安装教程](https://github.com/fkiliver/SakuraTranslator/wiki/XUnity.AutoTranslator%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B)
   
 # 部署流程
+
+**针对不懂Python的普通用户**
+
 如果你已经完成安装，请参考[部署流程](https://github.com/fkiliver/SakuraTranslator/wiki/%E9%83%A8%E7%BD%B2%E6%B5%81%E7%A8%8B)
+
+**针对对大语言模型和Python有一定了解的进阶用户**
+
+你可以使用[这篇文档](https://github.com/fkiliver/SakuraTranslator/blob/master/CustomEndpoint.md)中的方式进行更加自定义的调用
